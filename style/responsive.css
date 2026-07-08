@@ -1,0 +1,125 @@
+@media (max-width: 991.98px) {
+
+    .card-left,
+    .card-left img {
+        height: 400px !important;
+    }
+
+    .heading-buttons {
+        align-self: flex-end !important;
+    }
+
+    .right-heading {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .heading-text {
+        width: 100%;
+        margin-top: 16px;
+    }
+
+
+
+}
+
+@media (max-width: 768px) {
+    h1.navbar-brand {
+        font-size: 18px !important;
+    }
+
+    .nav-head-text p{
+        font-size: 12px !important;
+    }
+
+    .navbar-collapse {
+        width: 100%;
+    }
+
+    .nav-right-part {
+        flex-direction: column;
+        align-items: flex-start !important;
+        width: 100%;
+        gap: 1.5rem !important;
+        padding-block: 1rem;
+        border-top: 1px solid var(--color-orange-100);
+    }
+
+    .nav-right-part img {
+        border: 2px solid var(--color-orange-300);
+        width: 32px;
+        height: 32px;
+        max-width: 100%;
+        margin-inline-end: 12px !important;
+    }
+
+    .nav-label {
+        display: inline-block !important;
+        font-size: 16px !important;
+        color: var(--color-gray-700);
+        transition: all 0.2s ease;
+        cursor: pointer;
+    }
+
+    .nav-label:hover {
+        color: var(--color-orange-600);
+    }
+
+    #recipeTab {
+        flex-wrap: nowrap;
+    }
+
+    #recipeTab .nav-link {
+        font-size: 12px !important;
+    }
+
+    #recipeTab .nav-item {
+        flex: 1;
+        min-width: 0;
+    }
+
+    #recipeTab .nav-link {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: calc(var(--spacing) * 1);
+        padding-inline: 4px;
+        font-size: 12px;
+        width: 100%;
+    }
+
+    #recipeTab .nav-link span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .heading-text h3 {
+        font-size: 24px !important;
+    }
+
+    .heading-text p {
+        font-size: 14px !important;
+    }
+
+    .alert .extended-time {
+        font-size: 14px !important;
+    }
+
+    .alert .extended-time-desc {
+        font-size: 12px !important;
+    }
+
+    .nutrition-element {
+        font-size: 12px !important;
+    }
+
+    .nutrition-stat {
+        font-size: 16px !important;
+    }
+
+    .img-info .desc {
+        font-size: 12px !important;
+    }
+}

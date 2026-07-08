@@ -1,0 +1,403 @@
+:root {
+  --color-red-50: oklch(97.1% .013 17.38);
+  --color-red-100: oklch(93.6% .032 17.717);
+  --color-red-500: oklch(63.7% .237 25.331);
+  --color-red-600: oklch(57.7% .245 27.325);
+  --color-red-800: oklch(44.4% .177 26.899);
+  --color-orange-50: oklch(98% .016 73.684);
+  --color-orange-100: oklch(95.4% .038 75.164);
+  --color-orange-200: oklch(90.1% .076 70.697);
+  --color-orange-300: oklch(83.7% .128 66.29);
+  --color-orange-500: oklch(70.5% .213 47.604);
+  --color-orange-600: oklch(64.6% .222 41.116);
+  --color-amber-50: oklch(98.7% .022 95.277);
+  --color-amber-400: oklch(82.8% .189 84.429);
+  --color-amber-600: oklch(66.6% .179 58.318);
+  --color-yellow-50: oklch(98.7% .026 102.212);
+  --color-yellow-100: oklch(97.3% .071 103.193);
+  --color-yellow-400: oklch(85.2% .199 91.936);
+  --color-yellow-600: oklch(68.1% .162 75.834);
+  --color-green-100: oklch(96.2% .044 156.743);
+  --color-green-600: oklch(62.7% .194 149.214);
+  --color-green-700: oklch(52.7% .154 150.069);
+  --color-blue-100: oklch(93.2% .032 255.585);
+  --color-blue-500: oklch(62.3% .214 259.815);
+  --color-blue-600: oklch(54.6% .245 262.881);
+  --color-blue-700: oklch(48.8% .243 264.376);
+  --color-pink-100: oklch(94.8% .028 342.258);
+  --color-pink-600: oklch(59.2% .249 .584);
+  --color-gray-50: oklch(98.5% .002 247.839);
+  --color-gray-200: oklch(92.8% .006 264.531);
+  --color-gray-500: oklch(55.1% .027 264.364);
+  --color-gray-600: oklch(44.6% .03 256.802);
+  --color-gray-700: oklch(37.3% .034 259.733);
+  --color-gray-900: oklch(21% .034 264.665);
+}
+
+
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.bg-gradient {
+  background-image: linear-gradient(to bottom right, #F97316, #EF4444) !important;
+}
+
+.fs-20px {
+  font-size: 20px !important;
+}
+
+.m-12px {
+  margin: 12px;
+}
+
+.ms-12px {
+  margin-inline-start: 12px;
+}
+
+.me-12px {
+  margin-inline-end: 12px;
+}
+
+.mt-12px {
+  margin-block-start: 12px;
+}
+
+.mb-12px {
+  margin-block-end: 12px;
+}
+
+.mx-12px {
+  margin-inline: 12px;
+}
+
+.my-12px {
+  margin-block: 12px;
+}
+
+.gray-700 {
+  color: var(--color-gray-700);
+}
+
+/* ------------------------------------------------------ */
+
+body {
+  background-image: linear-gradient(to bottom right, #FFF7ED, #FFFBEB, #FEFCE8);
+}
+
+nav {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  border-bottom: var(--color-orange-100) solid 1px;
+}
+
+.nav-head-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.nav-head-text p {
+  color: var(--color-gray-500);
+}
+
+.nav-right-part img {
+  width: 40px;
+  height: 40px;
+  border: var(--color-orange-300) 2px solid;
+  cursor: pointer;
+}
+
+.nav-right-part button i {
+  color: var(--color-gray-600);
+}
+
+.navbar-toggler {
+  border: none;
+  padding: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler i {
+  font-size: 24px;
+  color: var(--color-gray-600);
+  transition: all 0.1s ease;
+}
+
+.navbar-toggler i:hover {
+  color: var(--color-orange-600) !important;
+}
+
+.main-content>.row.g-0 {
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.img-badge i {
+  color: var(--color-yellow-400);
+}
+
+.img-badge .reviews {
+  color: var(--color-gray-500);
+}
+
+.prep-time i {
+  color: var(--color-orange-500);
+}
+
+.cook-time i {
+  color: var(--color-red-500);
+}
+
+.servings i {
+  color: var(--color-blue-500);
+}
+
+.img-info .desc {
+  color: var(--color-gray-500) !important;
+}
+
+.main-content {
+  max-width: 1320px;
+  margin-inline: auto;
+  /* padding: 10px; */
+  padding-block: 32px;
+  /* box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1); */
+}
+
+.sec-content {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px #0000001a, 0 8px 10px -6px #0000001a;
+}
+
+.food-info {
+  padding: 40px;
+  height: 750px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #fe886a4d transparent;
+}
+
+.heading-buttons button {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-600);
+  transition: all 0.1s ease;
+}
+
+.heading-buttons button:hover {
+  background-color: var(--color-orange-200);
+}
+
+
+.easy {
+  background-color: var(--color-green-100);
+  color: var(--color-green-700);
+  padding: 4px 12px;
+}
+
+.american {
+  background-color: var(--color-blue-100);
+  color: var(--color-blue-700);
+  padding: 4px 12px;
+}
+
+.food-info h3 {
+  font-size: 36px;
+  color: var(--color-gray-900);
+  margin-bottom: 8px;
+}
+
+.food-desc {
+  color: var(--color-gray-600) !important;
+  font-size: 18px;
+}
+
+.alert {
+  background-color: var(--color-red-50);
+  border-radius: 8px;
+  border-left: 4px var(--color-red-500) solid;
+}
+
+.extended-time {
+  color: var(--color-red-800);
+}
+
+.extended-time-desc {
+  color: var(--color-red-600);
+}
+
+.alert i {
+  color: var(--color-red-500);
+  font-size: 20px;
+}
+
+.food-info-tabs .nav-link {
+  color: var(--color-gray-500);
+  border: none;
+  background: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.food-info-tabs .nav-link i {
+  margin-right: 6px;
+  transition: color 0.2s ease;
+}
+
+.food-info-tabs .nav-link:hover:not(.active) {
+  color: var(--color-gray-700);
+}
+
+.food-info-tabs .nav-link.active {
+  color: var(--color-orange-600);
+  border-bottom: 2px solid var(--color-orange-500);
+}
+
+.food-info-tabs .nav-link:hover:not(.active) i,
+.food-info-tabs .nav-link.active i {
+  color: inherit;
+}
+
+.food-info-tabs {
+  border-bottom: 1px var(--color-gray-200) solid;
+  margin-bottom: 24px;
+}
+
+.ingredients-area {
+  background-image: linear-gradient(to bottom right, #FFF7ED, #FFFBEB, #FEFCE8);
+}
+
+.ingredients-area span {
+  background-color: var(--color-orange-500);
+  width: 24px;
+  height: 24px;
+  margin: 2px 12px 0px 0px;
+}
+
+.instructions-area {
+  height: 350px;
+  scrollbar-width: thin;
+}
+
+.instructions-area span.badge {
+  background-color: var(--color-orange-500) !important;
+  font-size: 20px;
+  width: 48px;
+  height: 48px;
+}
+
+.instructions-area p {
+  color: var(--color-gray-700) !important;
+}
+
+.nutrition-area {
+  height: 350px;
+  overflow-y: auto;
+}
+
+.nutrition-area .icon-container {
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fire {
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-600);
+}
+
+.dumbbell {
+  background-color: var(--color-blue-100);
+  color: var(--color-blue-600);
+}
+
+.wheat {
+  background-color: var(--color-yellow-100);
+  color: var(--color-yellow-600);
+}
+
+.drop {
+  background-color: var(--color-red-100);
+  color: var(--color-red-600);
+}
+
+.seed {
+  background-color: var(--color-green-100);
+  color: var(--color-green-600);
+}
+
+.cube {
+  background-color: var(--color-pink-100);
+  color: var(--color-pink-600);
+}
+
+.nutrition-card {
+  background-color: var(--color-gray-50);
+  border-radius: 12px;
+}
+
+.tip-card {
+  border-radius: 12px;
+  border-left: var(--color-amber-400) 4px solid;
+  background-color: var(--color-amber-50);
+}
+
+.check i {
+  color: var(--color-amber-600);
+}
+
+.nav-right-part button {
+  transition: transform 0.15s ease;
+}
+
+.nav-right-part button i {
+  color: var(--color-gray-600);
+  transition: color 0.2s ease;
+}
+
+.nav-right-part button:hover i,
+.nav-right-part button:hover .nav-label {
+  color: var(--color-orange-500);
+}
+
+.nav-right-part button:active {
+  transform: scale(0.92);
+}
+
+.nav-right-part button:active {
+    transform: none;
+}
+
+.try-another {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px var(--color-gray-200) solid;
+}
+
+.try-another button {
+  padding: 12px 24px;
+  background-image: linear-gradient(to right, #f97316, #ef4444);
+  border: none;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.try-another button:hover {
+  transform: scale(1.05, 1.05);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  background-image: linear-gradient(to right, #ea580c, #dc2626);
+}
